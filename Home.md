@@ -1,4 +1,2 @@
-# Keystone
-
 * [[Configuration guide]]
 * [[Testing]]
