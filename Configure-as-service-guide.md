@@ -2,18 +2,13 @@ If you want to add the keystone to init.d to run it as a service there are sever
 
 **etc/init/keystoneoauth2.conf**
 `# keystoneoauth2 - keystoneoauth2 job file`  
-
 `description "Keystone server extended to use OAuth2.0"`  
 `author "Enrique G. Navalon <garcianavalon@gmail.com>"`  
-
 `start on (local-filesystems and net-device-up IFACE!=lo)`  
 `stop on runlevel [016]`  
-
 `# Automatically restart process if crashed`  
 `respawn`  
-
 `setuid root`  
-
 `script`  
     `cd /home/isabel/keystone-idm-with-oauth2/`  
     `#activate the venv`  
