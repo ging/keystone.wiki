@@ -7,8 +7,8 @@ Quick notes on how to install a keystone server on Ubuntu. For more up-to-date a
 `$ sudo apt-get install python-dev libxml2-dev libxslt1-dev libsasl2-dev libsqlite3-dev libssl-dev libldap2-dev libffi-dev`  
 * Python dependencies:  
 `$ python tools/install_venv.py`  
-* Verify
-`$ source .venv/bin/activate`
-`$ python`
-`>>> import keystone`
-`>>>`
+* Verify  
+`$ source .venv/bin/activate`  
+`$ python`  
+`>>> import keystone`  
+`>>>`  
