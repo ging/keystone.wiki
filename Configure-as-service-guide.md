@@ -1,6 +1,6 @@
 If you want to add the keystone to init.d to run it as a service there are several possibilities. You can try to reuse the scripts provided with keystone or you can add the following file to etc/init:
 
-**etc/init/keystoneoauth2.conf**
+**etc/init/keystoneoauth2.conf**  
 `# keystoneoauth2 - keystoneoauth2 job file`  
 `description "Keystone server extended to use OAuth2.0"`  
 `author "Enrique G. Navalon <garcianavalon@gmail.com>"`  
