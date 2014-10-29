@@ -3,10 +3,12 @@ Quick notes on how to configure a development Keystone server. For a more up-to-
 ## Configuration
 * Create a basic configuration file  
 `$ cp etc/keystone.conf.sample etc/keystone.conf`  
+
+_Run the following commands with the .venv activated or with `tools/with_venv.sh`_  
 * Create the database  
-`$ bin/keystone-manage db_sync`  
+`$ tools/with_venv.sh bin/keystone-manage db_sync`  
 * Create tables for the OAuth2.0 extension  
-`$ bin/keystone-manage db_sync --extension=oauth2`  
+`$ tools/with_venv.sh bin/keystone-manage db_sync --extension=oauth2`  
 * Run the server  
 `$ tools/with_venv.sh bin/keystone-all`  
 
