@@ -13,3 +13,5 @@ Quick notes on how to configure a development Keystone server. For a more up-to-
 ## Initial sample data
 With the server open, on a different terminal run:  
 `$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`
+El ejemplo de uso que viene en la web (`$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`) te configura servicios por defecto con IP en localhost. Debemos pasarle las IP correctas, en nuestro caso con poner la IP del servidor en todas debería ser suficiente, ya que no usamos más que el **Keystone Identity Service**:
+`CONTROLLER_PUBLIC_ADDRESS=server_ip` 
