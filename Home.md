@@ -1,6 +1,6 @@
 Welcome to the Keystone OAuth2.0 Extension wiki.
 
-* ## User guides
+### * User guides
  * [[Enabling the OAuth2.0 Extension]]
  * [[Configuration guide]]
  * Using the OAuth2.0 Extension
