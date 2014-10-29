@@ -12,3 +12,6 @@ Quick notes on how to install a keystone server on Ubuntu. For more up-to-date a
 `$ python`  
 `>>> import keystone`  
 `>>>`  
+* Create default configuration file  
+`$ cp etc/keystone.conf.sample etc/keystone.conf`  
+* Head to [[Keystone Configuration guide]] to setup your server  
