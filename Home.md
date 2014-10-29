@@ -12,3 +12,4 @@ Welcome to the Keystone OAuth2.0 Extension wiki.
  * [[Keystone Installation guide]]
  * [[Keystone Configuration guide]]
  * [[Testing]]
+ * [[Configure as service guide]]
