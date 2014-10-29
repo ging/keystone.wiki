@@ -5,9 +5,9 @@ Welcome to the Keystone OAuth2.0 Extension wiki.
  * [[Configuration guide]]
  * Using the OAuth2.0 Extension
    * [[The client: python-keystoneclient extension]]
-   * [[Consumers REST API and usage]]
-   * [[Users REST API and usage]]
-   * [[Full API reference]]
+    * [[Consumers REST API and usage]]
+    * [[Users REST API and usage]]
+    * [[Full API reference]]
 * Developer guides
  * [[Installation guide]]
  * [[Configuration guide]]
