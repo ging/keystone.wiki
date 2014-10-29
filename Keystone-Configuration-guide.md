@@ -12,7 +12,7 @@ Quick notes on how to configure a development Keystone server. For a more up-to-
 
 ## Initial sample data
 With the server open, on a different terminal run:  
-`$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`
+`$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`  
 **IMPORTANT NOTE**
 Running the script like that will create you a serivce catalog with all IP addresses set to _localhost_. If we are not setting up a development Keystone server we have to run the script with the following variables set to IPs of the machines where those services are running (typically all the address where keystone is installed):  
 `CONTROLLER_PUBLIC_ADDRESS`  
