@@ -1,13 +1,13 @@
 Quick notes on how to configure a development Keystone server. For a more up-to-date and in-depth documentation please head to the official Keystone Documentation: http://docs.openstack.org/developer/keystone/developing.html  
 
 ## Configuration
-* Create a basic configuration file
+* Create a basic configuration file  
 `$ cp etc/keystone.conf.sample etc/keystone.conf`  
-* Create the database
+* Create the database  
 `$ bin/keystone-manage db_sync`  
-* Create tables for the OAuth2.0 extension
+* Create tables for the OAuth2.0 extension  
 `$ bin/keystone-manage db_sync --extension=oauth2`  
-* Run the server
+* Run the server  
 `$ tools/with_venv.sh bin/keystone-all`  
 
 ## Initial sample data
