@@ -9,6 +9,8 @@ _Run the following commands with the .venv activated or with `tools/with_venv.sh
 `$ tools/with_venv.sh bin/keystone-manage db_sync`  
 * Create tables for the OAuth2.0 extension  
 `$ tools/with_venv.sh bin/keystone-manage db_sync --extension=oauth2`  
+* Create tables for the Fiware Roles extension  
+`$ tools/with_venv.sh bin/keystone-manage db_sync --extension=roles`  
 * Run the server  
 `$ tools/with_venv.sh bin/keystone-all`  
 
