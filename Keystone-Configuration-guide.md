@@ -15,6 +15,7 @@ _Run the following commands with the .venv activated or with `tools/with_venv.sh
 `$ tools/with_venv.sh bin/keystone-all`  
 
 ## Initial sample data
+Keystone comes with a handy script to initialize the database with some projects and users and the basic openstack services. We have modified the script to also initialize the IdM's requirements like an admin account for the portal. **TODO:** also create de default non-editable roles and permissions.  
 With the server open, on a different terminal run:  
 `$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`  
 **IMPORTANT NOTE**
