@@ -18,6 +18,6 @@ _Run the following commands with the .venv activated or with `tools/with_venv.sh
 Keystone comes with a handy script to initialize the database with some projects and users and the basic openstack services. We have modified the script to also initialize the IdM's requirements like an admin account for the portal. **TODO:** also create de default non-editable roles and permissions.  
 With the server open, on a different terminal run:  
 `$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`  
-**IMPORTANT NOTE**
+**IMPORTANT NOTE**  
 Running the script like that will create you a serivce catalog with all IP addresses set to _localhost_. If we are not setting up a development Keystone server we have to run the script with the following variables set to IPs of the machines where those services are running (typically all the address where keystone is installed):  
 `$ OS_SERVICE_TOKEN=ADMIN CONTROLLER_PUBLIC_ADDRESS=IP  CONTROLLER_ADMIN_ADDRESS=IP  CONTROLLER_INTERNAL_ADDRESS=IP  tools/with_venv.sh tools/sample_data.sh`
