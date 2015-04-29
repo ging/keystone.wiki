@@ -1,5 +1,5 @@
 ### NOTE:  
-If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic configuration (https://github.com/ging/idm_deployment)
+If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic configuration https://github.com/ging/idm_deployment
 
 ***
 
