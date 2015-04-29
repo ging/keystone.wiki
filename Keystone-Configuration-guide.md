@@ -1,3 +1,8 @@
+### NOTE:  
+If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic configuration (https://github.com/ging/idm_deployment)
+
+***
+
 Quick notes on how to configure a development Keystone server. For a more up-to-date and in-depth documentation please head to the official Keystone Documentation: http://docs.openstack.org/developer/keystone/developing.html  
 
 ## Configuration
