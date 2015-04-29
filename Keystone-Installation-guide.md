@@ -1,3 +1,8 @@
+### NOTE:  
+If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment
+
+***
+
 Quick notes on how to install a keystone server on Ubuntu. For more up-to-date and in-depth documentation please take a look at the official Keystone documentation: http://docs.openstack.org/developer/keystone/index.html  
 ## Setting up the environment
 * Get the code:  
