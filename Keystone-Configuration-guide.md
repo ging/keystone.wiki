@@ -1,6 +1,5 @@
 ### NOTE:  
-If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic configuration https://github.com/ging/idm_deployment
-
+If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment
 ***
 
 Quick notes on how to configure a development Keystone server. For a more up-to-date and in-depth documentation please head to the official Keystone Documentation: http://docs.openstack.org/developer/keystone/developing.html  
@@ -20,7 +19,8 @@ _Run the following commands with the .venv activated or with `tools/with_venv.sh
 `$ tools/with_venv.sh bin/keystone-all`  
 
 ## Initial sample data
-Keystone comes with a handy script to initialize the database with some projects and users and the basic openstack services. We have modified the script to also initialize the IdM's requirements like an admin account for the portal. **TODO:** also create de default non-editable roles and permissions.  
+Keystone comes with a script to initialize the database with some projects and users and the basic openstack services and endpoints. This is enough to start using Keystone in a testing envinronment but if you intend to use it as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment  
+
 With the server open, on a different terminal run:  
 `$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`  
 **IMPORTANT NOTE**  
