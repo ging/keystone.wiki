@@ -15,3 +15,6 @@ Quick notes on how to install a keystone server on Ubuntu. For more up-to-date a
 * Create default configuration file  
 `$ cp etc/keystone.conf.sample etc/keystone.conf`  
 * Head to [[Keystone Configuration guide]] to setup your server  
+### Important Note  
+If you want to use a mysql database you need to run the following command, as python mysql library is not included by default in keystone:  
+`$ tools/with_venv.sh pip install mysql-python`
