@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 ### NOTE:  
 If you are planning to use this Keystone as the back-end for FIWARE [Identity Manager](https://github.com/ging/horizon/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment
 
