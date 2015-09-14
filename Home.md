@@ -1,4 +1,4 @@
-Welcome to the Keystone OAuth2.0 Extension wiki.
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
 
 * **Installation and Configuration guides**
  * [[Keystone Installation guide]]
