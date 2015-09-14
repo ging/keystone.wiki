@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 To test we use the keystone built in system for testing using **tox** and **testr**
 Execute all tests: `$ sudo tox`  
 Execute the extension tests: `sudo tox -e py27 --  keystone.tests.test_v3_oauth2`  
