@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 If you want to add the keystone to init.d to run it as a service there are several possibilities. You can try to reuse the scripts provided with keystone or you can add a .conf file to etc/init. Here is a basic template.
 
 Run it with `$ sudo service keystone_idm start`
